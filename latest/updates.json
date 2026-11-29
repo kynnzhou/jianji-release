@@ -1,52 +1,52 @@
 {
   "manifest_version": 1,
-  "version": "1.0.38",
+  "version": "1.0.39",
   "channel": "stable",
-  "published_at": "2026-11-01T14:10:11Z",
-  "notes": "简记 1.0.38\n\n这一版的主线是「AI 从问答到动手」：AI 助手现在能按你的指令自己整理笔记库——改完可审、可撤销。同时带来图表渲染、智能视图和一批日常体验升级。\n\n新增\n\nAI 动手整理：对 AI 助手说「把这篇整理成 Markdown」「给工作笔记打上标签」，它会先检索笔记、列出改动清单，你逐条勾选后才真正执行，整批可一键撤销；手机端同样可用。\n\n个人 AI 服务：每位用户可在设置里填自己的 AI 接口地址和 API Key，用自己的模型和额度；家人继续用共享配置互不影响，每日次数上限照常生效。\n\nmermaid 图表：在笔记里用 ```mermaid 代码块写流程图、时序图、甘特图，预览时直接渲染成图，自动适配深色模式。\n\n智能视图：把常用筛选条件存成视图，看板形态拖拽卡片即改标签，表格形态支持分组折叠与汇总；配合 ==高亮语法== 可把文字标成六种颜色。\n\n安卓桌面加强：新增「最近笔记」桌面组件（点条目直达笔记）和下拉快捷设置里的「记一笔」磁贴。\n\nAI 用量与限额：设置里可看今日/本月调用次数和近两周趋势；管理员可给单个家庭成员单独设每日 AI 上限（没设的跟随全局）。\n\n改进\n\n模型选择更自由：设置中心与问答栏共用同一份实时模型列表，服务端默认模型与最大输出长度都可在界面调整；Ollama、LM Studio 等本地模型无需 Key、填地址即用。\n\nAI 回复更好用：整篇转成 Markdown 后可一键替换整篇笔记（原文自动进历史版本）；语音速记转写后自动去语气词、补标点。\n\nMCP 接入扩展到 12 个工具：新增按笔记本取笔记、给笔记加标签、向笔记追加内容等能力。\n\nAI 入口常驻显示：未配置 AI 时入口不再隐藏，点进去按角色给出配置引导。\n\n修复\n\nAI 设置保存不再丢失已配置的 Key（此前部分保存会把其他服务的配置一并清掉，重启后 AI 失效）。\n\n思考型模型（如 glm-5.3 系列）不再出现「回复为空」。\n\n安卓与电脑双向同步盲区：任一端改动，另一端的列表与编辑区现在都能实时看到。",
+  "published_at": "2026-11-29T16:40:41Z",
+  "notes": "简记 1.0.39\n\n这一版的主线是「把笔记交给 AI，更可控」：历史版本能看清每一版来自哪里、改了什么；不想给 AI 看的笔记可以单独关掉；每个人都能给自己的 AI 立几条规矩。同时带来安卓语音速记、多词搜索，以及一批加固与修复。\n\n新增\n\n安卓语音速记磁贴：下拉快捷设置里新增「语音速记」，点开即开始录音并转成文字；iPhone 可用快捷指令从控制中心、锁屏把语音记进简记。\n\nAI 新建笔记自动带来源：让 AI 助手参考几篇笔记新建一篇时，文末自动附上来源链接，点一下回到原文。\n\n读长笔记先看大纲：AI 助手整理笔记时可以先看大纲、再精读某一节；用 Claude、Cherry Studio 等外部 AI 客户端连接简记时同样支持，长笔记不必整篇读入。\n\n支持 Anthropic 协议：个人 AI 服务与管理卡新增「协议」选项，GLM Coding Plan 订阅与 Claude 官方接口填上 Key 即可用。\n\n历史版本看得更清：每个版本标明「来自 网页端 / 安卓端 / AI 助手 / 外部应用」；可切换「内容 / 差异」按行查看增删，没改动的段落自动折叠。\n\n笔记「不参与 AI」：在右键菜单、多选工具条、编辑器「更多」菜单或 AI 面板提示条里都能设置；设了之后 AI 问答、摘要与标签建议、动手整理、外部 AI 客户端都看不到这篇，自己搜索照常。\n\n个人 AI 指令：在设置里给自己的 AI 写几条要求（最多 2000 字），问答、动手整理、改写、摘要、周报都会遵守，家人之间互不影响。\n\n管理员开关「允许填服务器本机地址」：想用装在同一台机器上的模型服务，打开后勾选即可，不必再改配置文件。\n\n改进\n\n搜索支持多个词：用空格分开的每个词都要出现，分别落在标题、正文或标签里也可以；列表和正文里每个词各自高亮，手机端一致。\n\n搜索结果按相关度排序：标题命中的在前，其次是标签命中、正文命中；只搜标题、正文或标签时仍按更新时间。\n\nAI 设置更稳妥：管理员保存设置时，不会再把自己的个人模型名写成全家共用的默认模型；AI 推荐标签时优先沿用库里已有的标签。\n\n升级前自动留底：从旧版本升级时，程序会先完整备份数据再更新；想退回旧版本，用这份备份恢复即可。\n\n同机反向代理需要登记：经由装在同一台机器上的反向代理访问简记时，请在配置文件里登记代理地址，否则所有人会被算作同一个来源；直连使用不受影响。\n\n剪藏书签换了做法：点书签会在新标签页打开简记，把网页内容带进捕获框，由你确认后再保存。升级后请重新生成书签，并删除旧的「剪藏」访问令牌。\n\n只有管理员能下载安装包、一键安装更新；其他成员在「关于与更新」里只看到版本说明。\n\n分享更严格：新设或修改的分享密码至少 6 位；带密码的分享在 10 分钟内密码错满 30 次，会暂时关闭密码尝试。\n\n个人 AI 服务默认不能填服务器本机地址；确有需要，由管理员打开「允许填服务器本机地址」。\n\n回收站恢复的笔记不再恢复以前的分享链接，需要时请重新分享。\n\n手机端点笔记里的特殊链接（打电话、应用商店等）会被拦下并提示，网页链接照常交给系统浏览器。\n\nAI 问答单条问题最长 8000 字，超出会提示精简。\n\n修复\n\nAI 面板开着时不再盖住编辑器右上角的「置顶 / 分享 / 更多」等按钮；窗口在手机宽度与桌面宽度之间切换后，各栏不再异常折叠；AI 面板顶部的状态文字固定一行。\n\n右键「复制分享链接」不再把限时分享悄悄改成永久。\n\n导入不再拖垮服务：异常大的 Word 内嵌内容、超大空白页的 PDF、带特殊写法的 Markdown 都有了上限；Word 里超大的图片会跳过并在结果里提示，正文照常导入。\n\n笔记、分享页、AI 回复里的特殊写法不再可能在页面上叠出盖住整页的浮层；点击图表里的链接不会把当前页面带走。\n\n经本机隧道或转发访问时，不断更换来源地址无法再绕过登录失败锁定；未登录的超大请求会被直接拒绝，不再先读取。",
   "files": {
     "windows_setup": {
-      "name": "JianJi-Setup-1.0.38.exe",
-      "sha256": "7710e7ae6794335934035b9f99056786d130a42692831aef4c37adc27182e0bd",
-      "size": 33906374,
+      "name": "JianJi-Setup-1.0.39.exe",
+      "sha256": "967ddc042ddf1ff743c72d6e71cf9f34e7244b49c33842f9c9553b5b4b08d084",
+      "size": 34041451,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-Setup-1.0.38.exe",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-Setup-1.0.38.exe",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-Setup-1.0.38.exe",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-Setup-1.0.38.exe"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-Setup-1.0.39.exe",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-Setup-1.0.39.exe",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-Setup-1.0.39.exe",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-Setup-1.0.39.exe"
       ]
     },
     "fnos_fpk": {
-      "name": "JianJi-fnOS-1.0.38.fpk",
-      "sha256": "acb9e6b14b7c4a863e217e355919d6e1a7ca73b7478ac845c83df92347d918d0",
-      "size": 2675964,
+      "name": "JianJi-fnOS-1.0.39.fpk",
+      "sha256": "d48e18bd7baf2397792528b15d5bbf50dacb3ec2f4591b821d9dbad46ef4b588",
+      "size": 2724475,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-fnOS-1.0.38.fpk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-fnOS-1.0.38.fpk",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-fnOS-1.0.38.fpk",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/JianJi-fnOS-1.0.38.fpk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-fnOS-1.0.39.fpk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-fnOS-1.0.39.fpk",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-fnOS-1.0.39.fpk",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/JianJi-fnOS-1.0.39.fpk"
       ]
     },
     "android_apk": {
-      "name": "Jianji-Android-1.0.38.apk",
-      "sha256": "5edce6a49596c9616efa7e127d9c70c0dd7d06a79b9d4459d0be44502e6f3e16",
-      "size": 66322204,
+      "name": "Jianji-Android-1.0.39.apk",
+      "sha256": "58bad67da60c2a9c8577615a201fb5003a051de31c639ddbb59397fafe313c71",
+      "size": 66313577,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.apk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.apk",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.apk",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.apk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.apk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.apk",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.apk",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.apk"
       ]
     },
     "android_aab": {
-      "name": "Jianji-Android-1.0.38.aab",
-      "sha256": "1d69467380de6bf24b6fda0106a95829f457e2a98daf953092b509eef7e70642",
-      "size": 63768636,
+      "name": "Jianji-Android-1.0.39.aab",
+      "sha256": "d5cac4b9ec38792500d43d556eab784ac1870d97cea386fcd62e13a00220af9c",
+      "size": 63688573,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.aab",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.aab",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.aab",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.38/Jianji-Android-1.0.38.aab"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.aab",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.aab",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.aab",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.39/Jianji-Android-1.0.39.aab"
       ]
     }
   }
