@@ -1,52 +1,52 @@
 {
   "manifest_version": 1,
-  "version": "1.0.42",
+  "version": "1.0.43",
   "channel": "stable",
-  "published_at": "2026-12-15T07:54:06Z",
-  "notes": "简记 1.0.42\n\n新增\n\n- 快速记录后，可以看到内容是否已保存在本机、是否已同步。同步失败时可以就地重试，本机也无法保存时可导出原文。\n- 写作时可按需展开大纲、反向链接和相关笔记。进入专注模式后，正文居中显示，退出时恢复原来的布局。\n\n改进\n\n- 在笔记列表中可直接进入多选，批量整理笔记。首次复制分享链接前会先请你确认是否开启分享。\n- 应用 AI 提案前会检查笔记是否已变化。撤销时会保留你后来的修改，并提示跳过的操作数量和原因。\n- 实例备份会检查是否缺少恢复笔记和历史版本所需的信息。Windows 升级前若备份失败，会暂停安装并给出提示。\n\n修复\n\n- 修复恢复回收站笔记时可能丢失其他笔记草稿、离线重连后可能再次删除已恢复笔记的问题。\n- 修复上传附件时切换笔记或同时上传同名文件，附件可能插错位置的问题。\n- 修复安卓端加载失败后可能覆盖原文、编辑后笔记可能被移到其他笔记本，以及同步后内容偶尔回退的问题。\n- 修复导出时同名笔记可能互相覆盖、重新导入时附件可能被当作笔记的问题。\n- 修复按标签搜索漏掉笔记、标题含井号时双链可能跳错，以及每日回顾中当天新建超过 20 篇时计数不准的问题。",
+  "published_at": "2026-12-18T05:36:21Z",
+  "notes": "简记 1.0.43\n\n改进\n\n- Windows 服务管理器会显示当前版本，方便确认安装的是哪一版。",
   "files": {
     "windows_setup": {
-      "name": "JianJi-Setup-1.0.42.exe",
-      "sha256": "71ccbdac468642dd2235900d26def65c1547ff9764b1401eb347b47f975fd7c2",
-      "size": 38652165,
+      "name": "JianJi-Setup-1.0.43.exe",
+      "sha256": "6f1027ef6a96f567f7ab21dfe1d311e536a771532c5d16fbd1deef59b44b89f4",
+      "size": 38685381,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-Setup-1.0.42.exe",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-Setup-1.0.42.exe",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-Setup-1.0.42.exe",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-Setup-1.0.42.exe"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe"
       ]
     },
     "fnos_fpk": {
-      "name": "JianJi-fnOS-1.0.42.fpk",
-      "sha256": "224c56c1761be49d13f1447205af878a7b75daa97434b16afe8688019bad23d4",
-      "size": 2810493,
+      "name": "JianJi-fnOS-1.0.43.fpk",
+      "sha256": "3502732cc18caa980d3c96ca0553a75207cacea711aaed741c8e75fa2219ed7d",
+      "size": 2810523,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-fnOS-1.0.42.fpk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-fnOS-1.0.42.fpk",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-fnOS-1.0.42.fpk",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/JianJi-fnOS-1.0.42.fpk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk"
       ]
     },
     "android_apk": {
-      "name": "Jianji-Android-1.0.42.apk",
-      "sha256": "9e0eb20a7476b51862040dcd84642b7655385bb528dd1198711b3cdcc6c6e77d",
+      "name": "Jianji-Android-1.0.43.apk",
+      "sha256": "0d27530057b420c06f9908a876b7dda659ffc30a3f10bccb0cffceddff7e9eba",
       "size": 66813390,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.apk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.apk",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.apk",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.apk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk"
       ]
     },
     "android_aab": {
-      "name": "Jianji-Android-1.0.42.aab",
-      "sha256": "a799a7bffc34ea808e935ab2d98f41879294b60e7d5c15ba36cc5876711ee4a3",
-      "size": 64495981,
+      "name": "Jianji-Android-1.0.43.aab",
+      "sha256": "50aa081b5cf51b509e0861b6dea7d624c25978f063790417f08eed78799c63d9",
+      "size": 64495986,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.aab",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.aab",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.aab",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.42/Jianji-Android-1.0.42.aab"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab"
       ]
     }
   }
