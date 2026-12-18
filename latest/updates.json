@@ -1,52 +1,52 @@
 {
   "manifest_version": 1,
-  "version": "1.0.43",
+  "version": "1.0.44",
   "channel": "stable",
-  "published_at": "2026-12-18T05:36:21Z",
-  "notes": "简记 1.0.43\n\n改进\n\n- Windows 服务管理器会显示当前版本，方便确认安装的是哪一版。",
+  "published_at": "2026-12-18T15:38:40Z",
+  "notes": "简记 1.0.44\n\n改进\n\n- 快速记录遇到同步问题时，可以直接点击「查看同步详情」查看原因并重试；保存成功后详情面板会自动收起。\n\n修复\n\n- 标记为「不参与 AI」的笔记不再计入开放接口与 MCP 的标签统计和笔记本数量，AI 标签建议也会避开这些笔记的标签。\n\n\n简记 1.0.43\n\n改进\n\n- Windows 服务管理器会显示当前版本，方便确认安装的是哪一版。",
   "files": {
     "windows_setup": {
-      "name": "JianJi-Setup-1.0.43.exe",
-      "sha256": "6f1027ef6a96f567f7ab21dfe1d311e536a771532c5d16fbd1deef59b44b89f4",
-      "size": 38685381,
+      "name": "JianJi-Setup-1.0.44.exe",
+      "sha256": "37594f00c8e037a4e8e0b64c01381032efebad41acbfb85642a8fead40a6447f",
+      "size": 38685132,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-Setup-1.0.43.exe"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-Setup-1.0.44.exe",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-Setup-1.0.44.exe",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-Setup-1.0.44.exe",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-Setup-1.0.44.exe"
       ]
     },
     "fnos_fpk": {
-      "name": "JianJi-fnOS-1.0.43.fpk",
-      "sha256": "3502732cc18caa980d3c96ca0553a75207cacea711aaed741c8e75fa2219ed7d",
-      "size": 2810523,
+      "name": "JianJi-fnOS-1.0.44.fpk",
+      "sha256": "a09fbd148b29b8949d9844f5d135dc3f5222a8f0ac7fa2e2ead99c2118533975",
+      "size": 2811240,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/JianJi-fnOS-1.0.43.fpk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-fnOS-1.0.44.fpk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-fnOS-1.0.44.fpk",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-fnOS-1.0.44.fpk",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/JianJi-fnOS-1.0.44.fpk"
       ]
     },
     "android_apk": {
-      "name": "Jianji-Android-1.0.43.apk",
-      "sha256": "0d27530057b420c06f9908a876b7dda659ffc30a3f10bccb0cffceddff7e9eba",
+      "name": "Jianji-Android-1.0.44.apk",
+      "sha256": "5bad8768e03650a2e477f213b92238189c7e827f075a353846c8019f736c0906",
       "size": 66813390,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.apk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.apk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.apk",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.apk",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.apk"
       ]
     },
     "android_aab": {
-      "name": "Jianji-Android-1.0.43.aab",
-      "sha256": "50aa081b5cf51b509e0861b6dea7d624c25978f063790417f08eed78799c63d9",
-      "size": 64495986,
+      "name": "Jianji-Android-1.0.44.aab",
+      "sha256": "ebc105b61e7668f4492d1d7a948a76533e815bef53c31ddafeb04675455555ac",
+      "size": 64495992,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab",
-        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab",
-        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.43/Jianji-Android-1.0.43.aab"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.aab",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.aab",
+        "https://ghfast.top/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.aab",
+        "https://ghproxy.net/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.44/Jianji-Android-1.0.44.aab"
       ]
     }
   }
