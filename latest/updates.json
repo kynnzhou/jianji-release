@@ -1,48 +1,48 @@
 {
   "manifest_version": 1,
-  "version": "1.0.49",
+  "version": "1.0.50",
   "channel": "stable",
-  "published_at": "2026-12-20T13:39:09Z",
-  "notes": "简记 1.0.49\n\n新增\n\n- 粘贴表格自动整理：从 Excel、WPS 或网页复制的表格直接粘贴到笔记里即可自动转为标准表格，复制单个单元格仍按普通文字粘贴。\n- 刷新页面保留当前阅读位置：刷新浏览器或使用前进、后退时会记住当前打开的笔记、笔记本、标签或智能视图，退出登录后自动清空地址记录。\n- Docker 部署支持网页一键更新：管理员可在「设置 → 关于与更新」里一键拉取新版本并自动完成切换，失败时自动回滚到原版本。\n\n改进\n\n- 外部应用与 AI 协作改笔记更稳：局部替换、文末追加、改标签、回退历史与删除笔记均支持核对版本，避免覆盖刚在别处改过的内容。\n- 飞牛应用中心版的更新提示按管理员与普通成员区分说明，指引更清晰。\n- 容器停止与更新时能及时收尾正在进行的连接与备份循环，缩短等待并减少意外中断。\n\n修复\n\n- 修复 Docker 部署下更新服务健康检查端口不匹配及读取共享密钥权限不足的问题，确保 Docker 网页一键更新与镜像启动检查稳定通过。\n- 修复飞牛手动安装包升级前冷备偶发因文件占用中断的问题，自动修正备份目录权限并改用真实的每日备份新鲜度检测，确保每日自动备份稳定产出。\n- Docker 部署默认改用公开可直连的镜像仓库，改善无代理环境下的拉取与更新体验。\n\n\n简记 1.0.48\n\n新增\n\n- 粘贴表格自动整理：从 Excel、WPS 或网页复制的表格直接粘贴到笔记里即可自动转为标准表格，复制单个单元格仍按普通文字粘贴。\n- 刷新页面保留当前阅读位置：刷新浏览器或使用前进、后退时会记住当前打开的笔记、笔记本、标签或智能视图，退出登录后自动清空地址记录。\n- Docker 部署支持网页一键更新：管理员可在「设置 → 关于与更新」里一键拉取新版本并自动完成切换，失败时自动回滚到原版本。\n\n改进\n\n- 外部应用与 AI 协作改笔记更稳：局部替换、文末追加、改标签、回退历史与删除笔记均支持核对版本，避免覆盖刚在别处改过的内容。\n- 飞牛应用中心版的更新提示按管理员与普通成员区分说明，指引更清晰。\n- 容器停止与更新时能及时收尾正在进行的连接与备份循环，缩短等待并减少意外中断。\n\n修复\n\n- 修复飞牛手动安装包升级前冷备偶发因文件占用中断的问题，自动修正备份目录权限并改用真实的每日备份新鲜度检测，确保每日自动备份稳定产出。\n- Docker 部署默认改用公开可直连的镜像仓库，改善无代理环境下的拉取与更新体验。\n\n\n简记 1.0.47\n\n改进\n\n- 检查更新新增多个国内直连备用节点，手机与飞牛服务端在没有代理的网络环境下也能更快查出是否有新版本。\n\n修复\n\n- 修复安卓端在无代理网络下点击「检查更新」可能一直转圈、无法返回结果的问题；超时或网络不可达时会明确提示并提供手动下载地址。\n- 替换已失效的安装包备用下载源，提升飞牛与 Windows 服务端自动下载安装包时的成功率。\n\n\n简记 1.0.46\n\n新增\n\n- 令牌笔记本范围授权：创建个人令牌时可选定单个笔记本（例如「AI 协作区」），限制外部应用与 AI 只能读写、搜索该笔记本内的笔记。\n- 外部应用与 MCP 最近改动一键还原：开发者设置页新增最近改动记录列表，支持一键撤销外部写入；若笔记之后又被手工编辑过，会先提示冲突再由你决定是否强制还原。\n- 思源笔记与 Joplin 导入：支持直接导入思源笔记（`.sy.zip`）和 Joplin（`.jex` / 导出压缩包），自动保留目录层级、标签、时间、双向引用与图片附件。\n- flomo 导入：支持导入 flomo 单文件网页或导出压缩包，保留记录时间、正文与标签。\n- 笔记本级「不参与 AI」开关：可将整个笔记本设为不参与 AI 问答、摘要与开放接口访问，并在侧栏、编辑器和聊天区清晰提示。\n- AI 连接测试与模型拉取：配置全局或个人 AI 服务时，可直接测试连通并拉取可用模型列表，无需先保存。\n- 智能视图自选排序：看板与表格视图均支持按默认顺序、更新时间或标题升降序排列。\n- 安卓端个人 AI 指令设置：全员可在安卓设置页编辑自己的个人 AI 回复偏好。\n\n改进\n\n- 语义检索进度与状态提示：重建向量索引时实时显示进度并在失败时提供一键重试，明确说明发送给向量服务的数据范围；安卓搜索命中标识区分「语义命中」。\n- 分平台升级前确认提示：更新界面按 Windows、Docker/Linux、飞牛与安卓分别说明停机影响、备份建议与恢复方式。\n- 短期个人令牌：创建令牌可指定有效期，列表直观显示剩余天数或已过期状态，到期自动失效。\n- 编辑器代码块按回车自动延续上一行缩进；安卓登录页文案统一为「AI 助手」。\n- PDF 文档解析改用更宽松许可的解析组件，扫描页识别与防卡顿保护保持不变。\n\n修复\n\n- 修复中等宽度（900px 左右）窗口下左侧栏底部用户名区域偏窄的问题，用户名与四个快捷按钮均能完整显示。\n\n\n简记 1.0.44\n\n改进\n\n- 快速记录遇到同步问题时，可以直接点击「查看同步详情」查看原因并重试；保存成功后详情面板会自动收起。\n\n修复\n\n- 标记为「不参与 AI」的笔记不再计入开放接口与 MCP 的标签统计和笔记本数量，AI 标签建议也会避开这些笔记的标签。\n\n\n简记 1.0.43\n\n改进\n\n- Windows 服务管理器会显示当前版本，方便确认安装的是哪一版。",
+  "published_at": "2026-12-21T11:44:43Z",
+  "notes": "简记 1.0.50\n\n新增\n\n- AI 定时任务：在「设置 → AI 与智能服务」用自然语言安排定时整理、汇总或复盘，支持随时启停、取消、立即执行并一键查看生成笔记。\n- 管理员整实例备份网页界面：管理员可在「设置 → 数据与存储」直接创建、查看、复验、下载整实例备份包，按保留份数轮转旧备份，并生成隔离目录恢复指引。\n- 网页阅读体验增强：支持隐藏或一键恢复不需要常驻的笔记本、预览时一键折叠长代码块、点击图表全屏缩放查看，以及清除搜索高亮时保留当前阅读位置。\n- 安卓端目录大纲与文内搜索定位：阅读或编辑长笔记时可打开标题大纲快速跳转，支持文内关键词上下定位，从搜索结果进入时自动高亮定位。\n- AI 助手历史对话搜索与归档：历史会话支持按标题与聊天内容搜索，可先归档留存并随时恢复，减少误删。\n- 外部应用与 AI 助手支持查看笔记附件：新增列出附件清单与分片读取文本或 PDF 附件内容的能力，并遵守笔记访问权限与「不参与 AI」设置。\n- 管理员逐个开关外部 AI 工具：在「设置 → 开发者工具」可按需单独启用或停用任意外部工具，停用后立即生效。\n- 网页端支持拼音首字母快速搜笔记、中英文标点智能互转（自动跳过代码和链接），以及拖入 Markdown 文件时自由选择导入为新笔记、插入当前正文或作为附件保存。\n\n改进\n\n- 安卓端网络异常提示更细化：明确区分域名解析失败、服务拒绝连接、HTTPS 证书校验失败、超时与连接中断，方便快速排查连接问题。\n\n修复\n\n- 修复飞牛桌面图标在更新或改端口后偶发跳回旧默认端口的问题，升级与修改端口时同步更新桌面入口和运行配置，不再出现点击图标进错端口的情况。\n\n\n简记 1.0.49\n\n新增\n\n- 粘贴表格自动整理：从 Excel、WPS 或网页复制的表格直接粘贴到笔记里即可自动转为标准表格，复制单个单元格仍按普通文字粘贴。\n- 刷新页面保留当前阅读位置：刷新浏览器或使用前进、后退时会记住当前打开的笔记、笔记本、标签或智能视图，退出登录后自动清空地址记录。\n- Docker 部署支持网页一键更新：管理员可在「设置 → 关于与更新」里一键拉取新版本并自动完成切换，失败时自动回滚到原版本。\n\n改进\n\n- 外部应用与 AI 协作改笔记更稳：局部替换、文末追加、改标签、回退历史与删除笔记均支持核对版本，避免覆盖刚在别处改过的内容。\n- 飞牛应用中心版的更新提示按管理员与普通成员区分说明，指引更清晰。\n- 容器停止与更新时能及时收尾正在进行的连接与备份循环，缩短等待并减少意外中断。\n\n修复\n\n- 修复 Docker 部署下更新服务健康检查端口不匹配及读取共享密钥权限不足的问题，确保 Docker 网页一键更新与镜像启动检查稳定通过。\n- 修复飞牛手动安装包升级前冷备偶发因文件占用中断的问题，自动修正备份目录权限并改用真实的每日备份新鲜度检测，确保每日自动备份稳定产出。\n- Docker 部署默认改用公开可直连的镜像仓库，改善无代理环境下的拉取与更新体验。\n\n\n简记 1.0.48\n\n新增\n\n- 粘贴表格自动整理：从 Excel、WPS 或网页复制的表格直接粘贴到笔记里即可自动转为标准表格，复制单个单元格仍按普通文字粘贴。\n- 刷新页面保留当前阅读位置：刷新浏览器或使用前进、后退时会记住当前打开的笔记、笔记本、标签或智能视图，退出登录后自动清空地址记录。\n- Docker 部署支持网页一键更新：管理员可在「设置 → 关于与更新」里一键拉取新版本并自动完成切换，失败时自动回滚到原版本。\n\n改进\n\n- 外部应用与 AI 协作改笔记更稳：局部替换、文末追加、改标签、回退历史与删除笔记均支持核对版本，避免覆盖刚在别处改过的内容。\n- 飞牛应用中心版的更新提示按管理员与普通成员区分说明，指引更清晰。\n- 容器停止与更新时能及时收尾正在进行的连接与备份循环，缩短等待并减少意外中断。\n\n修复\n\n- 修复飞牛手动安装包升级前冷备偶发因文件占用中断的问题，自动修正备份目录权限并改用真实的每日备份新鲜度检测，确保每日自动备份稳定产出。\n- Docker 部署默认改用公开可直连的镜像仓库，改善无代理环境下的拉取与更新体验。\n\n\n简记 1.0.47\n\n改进\n\n- 检查更新新增多个国内直连备用节点，手机与飞牛服务端在没有代理的网络环境下也能更快查出是否有新版本。\n\n修复\n\n- 修复安卓端在无代理网络下点击「检查更新」可能一直转圈、无法返回结果的问题；超时或网络不可达时会明确提示并提供手动下载地址。\n- 替换已失效的安装包备用下载源，提升飞牛与 Windows 服务端自动下载安装包时的成功率。\n\n\n简记 1.0.46\n\n新增\n\n- 令牌笔记本范围授权：创建个人令牌时可选定单个笔记本（例如「AI 协作区」），限制外部应用与 AI 只能读写、搜索该笔记本内的笔记。\n- 外部应用与 MCP 最近改动一键还原：开发者设置页新增最近改动记录列表，支持一键撤销外部写入；若笔记之后又被手工编辑过，会先提示冲突再由你决定是否强制还原。\n- 思源笔记与 Joplin 导入：支持直接导入思源笔记（`.sy.zip`）和 Joplin（`.jex` / 导出压缩包），自动保留目录层级、标签、时间、双向引用与图片附件。\n- flomo 导入：支持导入 flomo 单文件网页或导出压缩包，保留记录时间、正文与标签。\n- 笔记本级「不参与 AI」开关：可将整个笔记本设为不参与 AI 问答、摘要与开放接口访问，并在侧栏、编辑器和聊天区清晰提示。\n- AI 连接测试与模型拉取：配置全局或个人 AI 服务时，可直接测试连通并拉取可用模型列表，无需先保存。\n- 智能视图自选排序：看板与表格视图均支持按默认顺序、更新时间或标题升降序排列。\n- 安卓端个人 AI 指令设置：全员可在安卓设置页编辑自己的个人 AI 回复偏好。\n\n改进\n\n- 语义检索进度与状态提示：重建向量索引时实时显示进度并在失败时提供一键重试，明确说明发送给向量服务的数据范围；安卓搜索命中标识区分「语义命中」。\n- 分平台升级前确认提示：更新界面按 Windows、Docker/Linux、飞牛与安卓分别说明停机影响、备份建议与恢复方式。\n- 短期个人令牌：创建令牌可指定有效期，列表直观显示剩余天数或已过期状态，到期自动失效。\n- 编辑器代码块按回车自动延续上一行缩进；安卓登录页文案统一为「AI 助手」。\n- PDF 文档解析改用更宽松许可的解析组件，扫描页识别与防卡顿保护保持不变。\n\n修复\n\n- 修复中等宽度（900px 左右）窗口下左侧栏底部用户名区域偏窄的问题，用户名与四个快捷按钮均能完整显示。\n\n\n简记 1.0.44\n\n改进\n\n- 快速记录遇到同步问题时，可以直接点击「查看同步详情」查看原因并重试；保存成功后详情面板会自动收起。\n\n修复\n\n- 标记为「不参与 AI」的笔记不再计入开放接口与 MCP 的标签统计和笔记本数量，AI 标签建议也会避开这些笔记的标签。\n\n\n简记 1.0.43\n\n改进\n\n- Windows 服务管理器会显示当前版本，方便确认安装的是哪一版。",
   "files": {
     "windows_setup": {
-      "name": "JianJi-Setup-1.0.49.exe",
-      "sha256": "f3087889da4f1082c9cd2710a7a8c3a53459f2f92f757f57eadffe85167d4ee5",
-      "size": 27427634,
+      "name": "JianJi-Setup-1.0.50.exe",
+      "sha256": "6a93ee228665589d01a15b2a161b1114b0dfcde34f0e4acaf37180953c2d89ec",
+      "size": 27508057,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/JianJi-Setup-1.0.49.exe",
-        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/JianJi-Setup-1.0.49.exe",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/JianJi-Setup-1.0.49.exe"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/JianJi-Setup-1.0.50.exe",
+        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/JianJi-Setup-1.0.50.exe",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/JianJi-Setup-1.0.50.exe"
       ]
     },
     "fnos_fpk": {
-      "name": "JianJi-fnOS-1.0.49.fpk",
-      "sha256": "166009346ec65943c9314421d2e395f4771463d303a5bd1998eaf59b611425fc",
-      "size": 2854978,
+      "name": "JianJi-fnOS-1.0.50.fpk",
+      "sha256": "25bbdea277a71f7109e5fc4941722823b2894d6e54de7e7fc13217b199fa299e",
+      "size": 2899425,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/JianJi-fnOS-1.0.49.fpk",
-        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/JianJi-fnOS-1.0.49.fpk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/JianJi-fnOS-1.0.49.fpk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/JianJi-fnOS-1.0.50.fpk",
+        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/JianJi-fnOS-1.0.50.fpk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/JianJi-fnOS-1.0.50.fpk"
       ]
     },
     "android_apk": {
-      "name": "Jianji-Android-1.0.49.apk",
-      "sha256": "026d036c3dc9f872be87bc8c102bf0aa6ff5b33eaec3ceef850d353b92e30cbf",
-      "size": 66895442,
+      "name": "Jianji-Android-1.0.50.apk",
+      "sha256": "eb84bf2218512375cccf6338853590d3f065aca434e4b95c72a1c11c159d6cf7",
+      "size": 66993882,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/Jianji-Android-1.0.49.apk",
-        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/Jianji-Android-1.0.49.apk",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/Jianji-Android-1.0.49.apk"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/Jianji-Android-1.0.50.apk",
+        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/Jianji-Android-1.0.50.apk",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/Jianji-Android-1.0.50.apk"
       ]
     },
     "android_aab": {
-      "name": "Jianji-Android-1.0.49.aab",
-      "sha256": "c80f6056c71c354609eae400f12ade7c837051b5fd304fa4f70995c9ecc4429f",
-      "size": 64548368,
+      "name": "Jianji-Android-1.0.50.aab",
+      "sha256": "85c8d9ba70573ddc78f8e3b37eaa5115f304542bb4cb597d368cd1bfcb2ab60d",
+      "size": 64636378,
       "urls": [
-        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/Jianji-Android-1.0.49.aab",
-        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/Jianji-Android-1.0.49.aab",
-        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.49/Jianji-Android-1.0.49.aab"
+        "https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/Jianji-Android-1.0.50.aab",
+        "https://gh-proxy.org/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/Jianji-Android-1.0.50.aab",
+        "https://gh-proxy.com/https://github.com/kynnzhou/jianji-release/releases/download/v1.0.50/Jianji-Android-1.0.50.aab"
       ]
     }
   }
